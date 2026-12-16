@@ -30,3 +30,34 @@ h1 {
 .card button:hover{
     background-color: aqua;
 }
+
+.navbar {
+    background-color: rgb(192, 242, 255);
+    padding: 10px;
+    text-align: center;
+     border-style: solid;
+    border-width: 2px;
+    border-color: black;
+    padding: 15px;
+    
+}
+
+.navbar a:hover{
+    color: rgb(234, 8, 144);
+}
+.navbar a{
+    color: black;
+    padding: 10px;
+    text-decoration: none;
+}
+
+body{
+    margin: 0px;
+}
+
+
+    
+
+
+
+

@@ -1,4 +1,4 @@
-alert("Hello from Js");
+// alert("Hello from Js");
 
 var users = [
     {
@@ -28,7 +28,8 @@ function toggleUser() {
 }
 
 function randomUser() {
-    fetch('https://randomuser.me/api/')
+    console.log("Random User button clicked");
+    fetch("https://randomuser.me/api/")
     .then(function(res) {
         return res.json();
     })
@@ -37,12 +38,11 @@ function randomUser() {
          var usergender = document.getElementById("user-gender");
          var userimage = document.getElementById("user-image");
 
-         username.innerHTML = data.result[0].name.first + " " + data.result[0].name.last;
-         usergender.innerHTML = data.result[0].gender;
-         userimage.src = data.result[0].picture.large;
+         username.innerHTML = data.results[0].name.first + " " + data.results[0].name.last;
+         usergender.innerHTML = data.results[0].gender;
+         userimage.src = data.results[0].picture.large;
     })
     .catch(function(err) {
-        console.log("Error occurred: ",err);
-
-    });
+        console.log("Error occurred: ", err);
+    })
 }
